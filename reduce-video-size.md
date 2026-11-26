@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/reduce-video-size
+---
+
 **Privacy Policy**
 
 This privacy policy applies to the Reduce Video Size app for mobile devices, together with any related services operated by Increasing Labs (collectively, the "Application"). Increasing Labs is hereby referred to as the "Service Provider".

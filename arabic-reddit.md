@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/arabic-reddit
+---
+
 # Privacy Policy
 
 Last updated: March 05, 2024

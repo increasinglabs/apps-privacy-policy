@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/whattodo
+---
+
 **Privacy Policy**
 
 Fanqish built the What To Do? I Am Bored! app as a Free app. This SERVICE is provided by Fanqish at no cost and is intended for use as is.

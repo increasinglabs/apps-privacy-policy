@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/sound-buttons
+---
+
 **Privacy Policy**
 
 This privacy policy applies to the Funny Sound Effects app (hereby referred to as "Application") for mobile devices that was created by Increase Labs (hereby referred to as "Service Provider") as a Freemium service. This service is intended for use "AS IS".

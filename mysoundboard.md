@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/mysoundboard
+---
+
 **Privacy Policy**
 
 Increase Apps built the My Soundboard app as a Free app. This SERVICE is provided by Increase Apps at no cost and is intended for use as is.

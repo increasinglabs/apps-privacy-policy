@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/random-movie-generator
+---
+
 **Privacy Policy**
 
 This privacy policy applies to the Random Movie Generator app (hereby referred to as "Application") for mobile devices that was created by Increasing Labs (hereby referred to as "Service Provider") as an Ad Supported service. This service is intended for use "AS IS".

@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/textbehindimage
+---
+
 **Privacy Policy**
 
 This privacy policy applies to the Easy Text Behind Image app (hereby referred to as "Application") for mobile devices that was created by Increase Labs (hereby referred to as "Service Provider") as an Ad Supported service. This service is intended for use "AS IS".

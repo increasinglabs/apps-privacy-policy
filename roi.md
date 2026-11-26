@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/roi
+---
+
 **Privacy Policy**
 
 This privacy policy applies to the روعي app for mobile devices, together with any related services operated by Andrew Nasef (collectively, the "Application"). Andrew Nasef is hereby referred to as the "Service Provider".

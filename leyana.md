@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/leyana
+---
+
 **Privacy Policy**
 
 This privacy policy applies to the ليا انا app (hereby referred to as "Application") for mobile devices that was created by Increase Apps (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".

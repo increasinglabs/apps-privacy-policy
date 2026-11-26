@@ -1,3 +1,7 @@
+---
+redirect_to: https://increasinglabs.com/app-privacy/mememaker-terms
+---
+
 **Terms & Conditions**  
 
 These terms and conditions apply to the Meme Maker app for mobile devices, together with any related services operated by Increasing Labs (collectively, the "Application"). Increasing Labs is hereby referred to as the "Service Provider".
