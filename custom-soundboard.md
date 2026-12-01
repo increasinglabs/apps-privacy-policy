@@ -27,6 +27,17 @@ This Application collects your device's location, which helps the Service Provid
 *   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
 *   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
 
+**Google Drive backup (optional)**
+
+Soundboard Maker Pro lets you back up your soundboards to your own Google Drive. This only happens if you choose to connect a Google account in the Backup screen.
+
+*   **Access requested:** the `drive.appdata` scope only. This lets the Application create, read, and delete its own hidden backup files in a private app folder in your Google Drive. The Application cannot see, open, or change any other file in your Drive.
+*   **How it is used:** to upload your backup files (your sounds, images, folders, and settings), list them, restore them to your device, and delete old backups. Your Google account email is shown in the app so you know which account is connected.
+*   **Where it goes:** backup files travel directly between your device and Google Drive. They are not sent to, stored on, or read by the Service Provider's servers, and are not shared with any third party, used for advertising, or used to train AI models.
+*   **Your control:** you can disconnect your Google account in the Backup screen at any time, and remove the Application's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). Deleting the backups from the app, or removing the Application's hidden data in Google Drive settings ("Manage apps"), deletes them.
+
+The Application's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
 **Do third parties see and/or have access to information obtained by the Application?**
 
 Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
@@ -37,6 +48,7 @@ Please note that the Application utilizes third-party services that have their o
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 *   [Clarity Analytics](https://clarity.microsoft.com/privacy?lang=en-US)
+*   [RevenueCat](https://www.revenuecat.com/privacy/) (in-app purchases)
 
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
@@ -67,7 +79,7 @@ The Service Provider are concerned about safeguarding the confidentiality of you
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2025-10-30
+This privacy policy is effective as of 2026-12-01
 
 **Your Consent**
 
