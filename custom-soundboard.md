@@ -17,15 +17,9 @@ The Service Provider may also use the information you provided them to contact y
 
 In addition, the Application may collect certain information automatically, including, but not limited to, the type of mobile device you use, your mobile devices unique device ID, the IP address of your mobile device, your mobile operating system, the type of mobile Internet browsers you use, and information about the way you use the Application.
 
-**Does the Application collect precise real time location information of the device?**
+**Does the Application collect location information?**
 
-This Application does not gather precise information about the location of your mobile device.
-
-This Application collects your device's location, which helps the Service Provider determine your approximate geographical location and make use of in below ways:
-
-*   Geolocation Services: The Service Provider utilizes location data to provide features such as personalized content, relevant recommendations, and location-based services.
-*   Analytics and Improvements: Aggregated and anonymized location data helps the Service Provider to analyze user behavior, identify trends, and improve the overall performance and functionality of the Application.
-*   Third-Party Services: Periodically, the Service Provider may transmit anonymized location data to external services. These services assist them in enhancing the Application and optimizing their offerings.
+The Application does not request location permission and does not collect the precise location of your device. The advertising and analytics services listed below (such as Google AdMob and Firebase) may derive an approximate location, such as your country or city, from your IP address. It is used to deliver ads and for aggregated analytics, as described in their own privacy policies.
 
 **Google Drive backup (optional)**
 
@@ -35,6 +29,10 @@ Soundboard Maker Pro lets you back up your soundboards to your own Google Drive.
 *   **How it is used:** to upload your backup files (your sounds, images, folders, and settings), list them, restore them to your device, and delete old backups. Your Google account email is shown in the app so you know which account is connected.
 *   **Where it goes:** backup files travel directly between your device and Google Drive. They are not sent to, stored on, or read by the Service Provider's servers, and are not shared with any third party, used for advertising, or used to train AI models.
 *   **Your control:** you can disconnect your Google account in the Backup screen at any time, and remove the Application's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions). Deleting the backups from the app, or removing the Application's hidden data in Google Drive settings ("Manage apps"), deletes them.
+
+**Home-screen widgets**
+
+If you add a Soundboard Maker widget to your home screen, the names, colors and file locations of the sounds you choose for it are stored only on your device, in storage shared between the Application and its widget. This data is not sent to the Service Provider or any third party, and it is not included in device or cloud backups. Uninstalling the Application deletes it.
 
 The Application's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
 
@@ -79,7 +77,7 @@ The Service Provider are concerned about safeguarding the confidentiality of you
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-12-01
+This privacy policy is effective as of 2026-12-02
 
 **Your Consent**
 
