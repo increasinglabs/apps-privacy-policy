@@ -17,8 +17,13 @@ The Application and the third-party services it uses may automatically collect i
 *   The time spent on the Application
 *   The operating system and device model you use
 *   Crash and performance reports
+*   How you interact with the Application's screens, such as taps, scrolls and replays of your session, collected through Microsoft Clarity
 
 This information is used to show ads, understand how the Application is used, fix crashes and improve the Application.
+
+**Microsoft Clarity**
+
+The Application uses Microsoft Clarity to see how its screens are used, through usage metrics, heatmaps and session replays, so we can improve the design. This data is processed by Microsoft. Where a consent choice is shown to you, Clarity only runs if your choice allows it. Learn more in the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
 
 **Data Stored on Your Device**
 
@@ -28,6 +33,7 @@ Your favorites, unlocked packs and settings are stored only on your device. Soun
 
 The Application uses third-party services that have their own Privacy Policy about handling data:
 
+*   [Microsoft Clarity](https://privacy.microsoft.com/privacystatement)
 *   [Google AdMob](https://support.google.com/admob/answer/6128543?hl=en)
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
@@ -64,7 +70,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes by updating this page. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-11-30
+This privacy policy is effective as of 2026-12-02
 
 **Your Consent**
 
