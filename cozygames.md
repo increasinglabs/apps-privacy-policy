@@ -60,11 +60,11 @@ You can stop all collection of information by the Application by uninstalling it
 
 **Data Retention Policy**
 
-The Service Provider does not keep personal data on its own servers. Data collected by the third-party services above is kept according to their own policies. Your cloud save can be removed from your Google Play Games or iCloud account settings. If you'd like the Service Provider to help with a deletion request, please contact them at andronasef@gmail.com and they will respond in a reasonable time.
+The Service Provider does not keep personal data on its own servers. Data collected by the third-party services above is kept according to their own policies. Your cloud save can be removed from your Google Play Games or iCloud account settings. If you'd like the Service Provider to help with a deletion request, please contact them at contact@increasinglabs.com and they will respond in a reasonable time.
 
 **Children**
 
-The Application is a general audience app and is not directed to children under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (andronasef@gmail.com) so that they will be able to take the necessary actions.
+The Application is a general audience app and is not directed to children under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact the Service Provider (contact@increasinglabs.com) so that they will be able to take the necessary actions.
 
 **Security**
 
@@ -82,4 +82,4 @@ By using the Application, you are consenting to the processing of your informati
 
 **Contact Us**
 
-If you have any questions regarding privacy while using the Application, please contact the Service Provider via email at andronasef@gmail.com.
+If you have any questions regarding privacy while using the Application, please contact the Service Provider via email at contact@increasinglabs.com.
