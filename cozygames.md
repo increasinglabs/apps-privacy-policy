@@ -34,7 +34,7 @@ Your progress, coins, purchases, house and settings are stored on your device. I
 
 **In-App Purchase**
 
-The Application offers an optional one-time purchase that removes ads. Payment is handled entirely by Google Play or the Apple App Store; the Service Provider never receives your payment details.
+The Application offers an optional one-time purchase (Pro) that removes ads and unlocks everything in the game. Payment is handled entirely by Google Play or the Apple App Store; the Service Provider never receives your payment details.
 
 **Third Party Access**
 
