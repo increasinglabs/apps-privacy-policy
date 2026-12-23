@@ -26,7 +26,7 @@ On Android and iOS, the Application shows ads through Google AdMob. Users in the
 
 **Game Accounts and Cloud Save**
 
-If you are signed in to Google Play Games (Android) or Game Center (iOS), the Application uses it to put your best times on leaderboards, where other players can see them with your game account's name, and to keep a copy of your progress (best times, missions, outfits and settings) in your own Google Play Games saved games or iCloud storage, so you can continue on another device. This copy is stored by Google or Apple under your account, not on the Service Provider's servers.
+If you are signed in to Google Play Games (Android) or Game Center (iOS), the Application uses it to put your best times on leaderboards, where other players can see them with your game account's name, and to keep a copy of your progress (best times and missions) in your own Google Play Games saved games or iCloud storage, so you can continue on another device. This copy is stored by Google or Apple under your account, not on the Service Provider's servers.
 
 **The Web Version**
 
