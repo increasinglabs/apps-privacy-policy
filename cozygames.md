@@ -4,15 +4,16 @@ redirect_to: https://increasinglabs.com/app-privacy/cozygames
 
 **Privacy Policy**
 
-This privacy policy applies to the Cozy Games app for Android and iOS (hereby referred to as "Application") that was created by Increasing Apps (hereby referred to as "Service Provider") as an Ad Supported service with an optional in-app purchase. This service is intended for use "AS IS".
+This privacy policy applies to the Cozy Games app for Android and iOS (hereby referred to as "Application") that was created by Increasing Labs (hereby referred to as "Service Provider") as an Ad Supported service with an optional in-app purchase. This service is intended for use "AS IS".
 
 **Information Collection and Use**
 
-The Application does not require an account and does not ask for your name, email, contacts, photos, microphone, camera or location.
+The Application does not require an account and does not ask for your name, email, contacts, photos, microphone, camera or precise location (GPS).
 
 The Application and the third-party services it uses may automatically collect information such as:
 
 *   Your device's Internet Protocol address (e.g. IP address) and device advertising identifier
+*   Your approximate location (such as country or city), estimated from the IP address by the ad and analytics services listed below. The Application never asks for the location permission
 *   The games and screens of the Application you open and the features you use (for example which games you play, how long a round takes, and what you buy with in-game coins)
 *   The time spent on the Application
 *   The operating system, device model and basic performance information (such as frame rate and memory), used to pick the right graphics quality for your device
@@ -26,7 +27,7 @@ The Application shows ads through Google AdMob. Rewarded videos are always your 
 
 **Game Accounts and Cloud Save**
 
-If you are signed in to Google Play Games (Android) or Game Center (iOS), the Application uses it to award achievements and to keep a copy of your game progress (coins, unlocked games, house decorations and settings) in your own Google Play Games saved games or iCloud storage, so you can continue on another device. This copy is stored by Google or Apple under your account, not on the Service Provider's servers.
+If you are signed in to Google Play Games (Android) or Game Center (iOS), the Application uses it to award achievements and to keep a copy of your game progress (coins, unlocked games and house decorations) in your own Google Play Games saved games or iCloud storage, so you can continue on another device. This copy is stored by Google or Apple under your account, not on the Service Provider's servers.
 
 **Data Stored on Your Device**
 
@@ -74,7 +75,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes by updating this page. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-12-21
+This privacy policy is effective as of 2026-12-24
 
 **Your Consent**
 
